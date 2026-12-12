@@ -1,0 +1,18 @@
+[project]
+name = "phyfuncgen"
+version = "0.1.0"
+description = "Functional3D: distilling heterogeneous functional priors into 3D generation"
+requires-python = ">=3.10"
+
+# Runtime dependencies come from the TRELLIS environment plus requirements.txt:
+# several of them (spconv, xformers, the local pysplishsplash build) are CUDA-version
+# specific.  This file exists so the package is importable as `phyfuncgen`, not to
+# drive installation.
+
+[tool.setuptools.packages.find]
+include = ["phyfuncgen*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+exclude = ["third_party"]

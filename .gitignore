@@ -1,0 +1,32 @@
+# Runs, experiment output, caches
+/runs/
+/output/
+/outputs/
+/checkpoints/
+/.cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Model weights and simulation output
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.npz
+*.glb
+*.ply
+
+# Third-party build products (machine specific)
+third_party/splishsplash/build/
+third_party/splishsplash/bin/
+*.so
+*.o
+*.a
+CMakeFiles/
+CMakeCache.txt
+
+# Editor / OS
+.DS_Store
+*.log

@@ -1,0 +1,4 @@
+# Added on top of the TRELLIS environment (versions the code was run with).
+peft==0.19.1
+pyyaml
+mujoco==3.17.0    # training only: drop test of everyday objects
